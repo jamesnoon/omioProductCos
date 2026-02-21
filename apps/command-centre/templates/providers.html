@@ -1,0 +1,129 @@
+<div class="page-header">
+    <div>
+        <h1>Providers</h1>
+        <div class="subtitle" id="provSubtitle">Loading...</div>
+    </div>
+</div>
+
+<!-- KPI cards -->
+<div class="stats-grid" id="provKpis"></div>
+
+<!-- Daily volume charts -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Daily Bookings — All Providers</h2>
+        <div class="chart-container chart-md">
+            <canvas id="provBookingsStacked"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Daily Revenue — All Providers</h2>
+        <div class="chart-container chart-md">
+            <canvas id="provRevenueLines"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Error + share charts -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Error Rate Comparison (7-Day Rolling Avg)</h2>
+        <div class="chart-container chart-md">
+            <canvas id="provErrorComparison"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Weekly Volume Share</h2>
+        <div class="chart-container chart-md">
+            <canvas id="provWeeklyShare"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- RPB + sold-out charts -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Revenue per Booking — Trend</h2>
+        <div class="chart-container chart-md">
+            <canvas id="provRpbTrend"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Sold-Out Rate Comparison</h2>
+        <div class="chart-container chart-md">
+            <canvas id="provSoldOutComparison"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Weekly comparison table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Weekly Comparison</h2>
+        <span class="table-meta" id="provTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="provSortHead">
+                    <th class="sortable" data-sort="name">Provider</th>
+                    <th class="sortable" data-sort="bookings" style="text-align:right">Total Bookings</th>
+                    <th class="sortable" data-sort="revenue" style="text-align:right">Total Revenue</th>
+                    <th class="sortable" data-sort="errorRate" style="text-align:right">Avg Error Rate</th>
+                    <th class="sortable" data-sort="soldOutRate" style="text-align:right">Avg Sold-Out</th>
+                    <th class="sortable" data-sort="rpb" style="text-align:right">&euro;/Booking</th>
+                    <th class="sortable" data-sort="peakDay" style="text-align:right">Peak Day</th>
+                </tr>
+            </thead>
+            <tbody id="provTableBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Provider Detail Drilldown -->
+<div class="chart-card" style="padding:0;overflow:hidden" id="provDetailSection">
+    <div style="padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px">
+        <h2 style="margin:0">Provider Detail</h2>
+        <select id="provProviderSelect" style="padding:6px 12px;border-radius:8px;border:1px solid var(--border);background:var(--bg-secondary);color:var(--text-primary);font-size:13px;cursor:pointer"></select>
+    </div>
+    <div style="padding:24px">
+        <!-- Detail KPIs -->
+        <div class="stats-grid" id="provDetailKpis" style="margin-bottom:20px"></div>
+        <!-- Detail charts -->
+        <div class="charts-row">
+            <div>
+                <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Bookings by Day of Week</h3>
+                <div class="chart-container chart-md">
+                    <canvas id="provDowChart"></canvas>
+                </div>
+            </div>
+            <div>
+                <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Error Rate — 7-Day Rolling</h3>
+                <div class="chart-container chart-md">
+                    <canvas id="provDetailErrorChart"></canvas>
+                </div>
+            </div>
+        </div>
+        <!-- 14-day breakdown table -->
+        <div class="table-card" style="margin-top:20px;margin-bottom:0;box-shadow:none;border:1px solid var(--border)">
+            <div class="table-header">
+                <h2>Last 14 Days — Daily Breakdown</h2>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th style="text-align:right">Bookings</th>
+                            <th style="text-align:right">Failures</th>
+                            <th style="text-align:right">Sold Outs</th>
+                            <th style="text-align:right">Error Rate</th>
+                            <th style="text-align:right">Revenue</th>
+                        </tr>
+                    </thead>
+                    <tbody id="provDetailTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

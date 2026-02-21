@@ -1,0 +1,85 @@
+<div class="page-header">
+    <div>
+        <h1>Routes</h1>
+        <div class="subtitle" id="rtSubtitle">Origin-destination route performance</div>
+    </div>
+    <div class="badge badge-behind" style="font-size:11px;padding:4px 10px">Sample Data</div>
+</div>
+
+<!-- KPI cards -->
+<div class="stats-grid" id="rtKpis"></div>
+
+<!-- Charts -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Top 10 Routes — Bookings</h2>
+        <div class="chart-container chart-md">
+            <canvas id="rtTopRoutesBar"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Revenue by Corridor</h2>
+        <div class="chart-container chart-md">
+            <canvas id="rtCorridorDoughnut"></canvas>
+        </div>
+    </div>
+</div>
+
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Conversion Rate by Route</h2>
+        <div class="chart-container chart-md">
+            <canvas id="rtConversionBar"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Average Price Distribution</h2>
+        <div class="chart-container chart-md">
+            <canvas id="rtPriceBar"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Corridor filter -->
+<div class="table-card" id="rtCorridorCard">
+    <div class="table-header">
+        <h2>Corridors</h2>
+        <span class="table-meta" id="rtCorridorMeta"></span>
+    </div>
+    <div style="padding:16px 24px" id="rtCorridorContainer"></div>
+</div>
+
+<!-- Corridor filter bar -->
+<div class="filter-bar" id="rtFilterBar" style="display:none">
+    <div class="filter-bar-inner">
+        <span class="filter-bar-label">Filtering by:</span>
+        <div id="rtActiveFilters"></div>
+        <button class="filter-clear-btn" id="rtClearFiltersBtn">Clear all</button>
+    </div>
+</div>
+
+<!-- Routes table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>All Routes</h2>
+        <span class="table-meta" id="rtTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="rtSortHead">
+                    <th class="sortable" data-sort="routeName">Route</th>
+                    <th class="sortable" data-sort="corridor">Corridor</th>
+                    <th class="sortable" data-sort="carrier">Carrier</th>
+                    <th class="sortable" data-sort="searches" style="text-align:right">Searches</th>
+                    <th class="sortable" data-sort="bookings" style="text-align:right">Bookings</th>
+                    <th style="text-align:right">WoW</th>
+                    <th class="sortable" data-sort="revenue" style="text-align:right">Revenue</th>
+                    <th class="sortable" data-sort="conversion" style="text-align:right">Conversion</th>
+                    <th class="sortable" data-sort="avgPrice" style="text-align:right">Avg Price</th>
+                </tr>
+            </thead>
+            <tbody id="rtTableBody"></tbody>
+        </table>
+    </div>
+</div>

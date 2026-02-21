@@ -1,0 +1,67 @@
+<div class="page-header">
+    <div>
+        <h1>Carriers</h1>
+        <div class="subtitle" id="carrSubtitle">UK train operating company performance</div>
+    </div>
+</div>
+
+<!-- KPI cards -->
+<div class="stats-grid" id="carrKpis"></div>
+
+<!-- Trend charts -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Bookings — 30 Day Trend (Top 10)</h2>
+        <div class="chart-container chart-md">
+            <canvas id="carrBookingsTrend"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Revenue by Carrier</h2>
+        <div class="chart-container chart-md">
+            <canvas id="carrRevenueDoughnut"></canvas>
+        </div>
+    </div>
+</div>
+
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Market Share — Bookings</h2>
+        <div class="chart-container chart-md">
+            <canvas id="carrMarketShare"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Average Ticket Price</h2>
+        <div class="chart-container chart-md">
+            <canvas id="carrAvgTicketBar"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Carrier Summary Table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Carrier Summary</h2>
+        <span class="table-meta" id="carrTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="carrSortHead">
+                    <th class="sortable" data-sort="name">Carrier</th>
+                    <th class="sortable" data-sort="bookings" style="text-align:right">Bookings</th>
+                    <th style="text-align:right">WoW</th>
+                    <th class="sortable" data-sort="revenue" style="text-align:right">Revenue</th>
+                    <th class="sortable" data-sort="avgPrice" style="text-align:right">Avg Price</th>
+                    <th class="sortable" data-sort="routes" style="text-align:right">Routes</th>
+                    <th class="sortable" data-sort="services" style="text-align:right">Wkly Services</th>
+                    <th class="sortable" data-sort="hhi" style="text-align:right">Avg HHI</th>
+                    <th class="sortable" data-sort="classes" style="text-align:right">Classes</th>
+                </tr>
+            </thead>
+            <tbody id="carrTableBody"></tbody>
+        </table>
+    </div>
+</div>
+

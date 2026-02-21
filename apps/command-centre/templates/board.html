@@ -1,0 +1,51 @@
+<div class="page-header">
+    <div>
+        <h1>Board Health</h1>
+        <div class="subtitle" id="boardSubtitle">Loading sprint data...</div>
+    </div>
+</div>
+
+<!-- Stats -->
+<div class="stats-grid" id="boardStats"></div>
+
+<!-- Sprint Issues Table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Sprint Issues</h2>
+        <span class="table-meta" id="boardTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Issue</th>
+                    <th>Summary</th>
+                    <th>Assignee</th>
+                    <th style="text-align:center">SP</th>
+                    <th>Status</th>
+                    <th>Epic</th>
+                </tr>
+            </thead>
+            <tbody id="boardTableBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Charts row -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Workload by Engineer</h2>
+        <div class="chart-container chart-md">
+            <canvas id="workloadChart"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Status Distribution</h2>
+        <div class="chart-container chart-md">
+            <canvas id="statusChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Blockers -->
+<div id="blockersSection"></div>

@@ -1,0 +1,52 @@
+<div class="page-header">
+    <div>
+        <h1>Weekly Performance</h1>
+        <div class="subtitle" id="weeklySubtitle">Commercial meeting view</div>
+    </div>
+    <span class="sample-banner" id="weeklySampleBanner" style="display:none">Sample Data</span>
+</div>
+
+<!-- Summary KPI cards -->
+<div class="stats-grid" id="weeklyKpis"></div>
+
+<!-- Charts row -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Daily Trend (Mon–Sun)</h2>
+        <div class="chart-container chart-md">
+            <canvas id="weeklyTrendChart"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Channel Breakdown</h2>
+        <div class="chart-container chart-md">
+            <canvas id="weeklyChannelChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Carrier Performance Table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Carrier Performance</h2>
+        <span class="table-meta" id="weeklyTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Carrier</th>
+                    <th style="text-align:center">Searches</th>
+                    <th style="text-align:center">Bookings</th>
+                    <th style="text-align:center">Revenue</th>
+                    <th style="text-align:center">Conversion</th>
+                    <th style="text-align:center">WoW</th>
+                </tr>
+            </thead>
+            <tbody id="weeklyCarrierBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Narrative -->
+<div id="weeklyNarrative"></div>

@@ -1,0 +1,54 @@
+<div class="page-header">
+    <div>
+        <h1>Customer Journeys</h1>
+        <div class="subtitle" id="cxjSubtitle">Who's travelling today — service, route, status, weather & disruption</div>
+    </div>
+    <a href="#/cx/disruption" class="badge badge-behind" style="font-size:11px;padding:4px 10px;text-decoration:none">View Network Disruption &rarr;</a>
+</div>
+
+<!-- KPI cards -->
+<div class="stats-grid" id="cxjKpis"></div>
+
+<!-- Filter pills -->
+<div class="table-card" id="cxjFilterCard">
+    <div class="table-header">
+        <h2>Filters</h2>
+        <span class="table-meta" id="cxjFilterMeta"></span>
+    </div>
+    <div style="padding:16px 24px" id="cxjFilterContainer"></div>
+</div>
+
+<!-- Active filter bar -->
+<div class="filter-bar" id="cxjFilterBar" style="display:none">
+    <div class="filter-bar-inner">
+        <span class="filter-bar-label">Filtering by:</span>
+        <div id="cxjActiveFilters"></div>
+        <button class="filter-clear-btn" id="cxjClearFiltersBtn">Clear all</button>
+    </div>
+</div>
+
+<!-- Journeys table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Today's Journeys</h2>
+        <span class="table-meta" id="cxjTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="cxjSortHead">
+                    <th class="sortable" data-sort="bookingRef">Booking</th>
+                    <th class="sortable" data-sort="passengerType">Passenger</th>
+                    <th class="sortable" data-sort="departureTime">Departs</th>
+                    <th>Service</th>
+                    <th class="sortable" data-sort="carrier">Carrier</th>
+                    <th>Route</th>
+                    <th class="sortable" data-sort="status">Status</th>
+                    <th>Weather</th>
+                    <th>Disruption</th>
+                </tr>
+            </thead>
+            <tbody id="cxjTableBody"></tbody>
+        </table>
+    </div>
+</div>

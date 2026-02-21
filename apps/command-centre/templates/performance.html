@@ -1,0 +1,104 @@
+<div class="page-header">
+    <div>
+        <h1>Performance</h1>
+        <div class="subtitle" id="perfSubtitle">Loading...</div>
+    </div>
+</div>
+
+<!-- Summary KPI cards -->
+<div class="stats-grid" id="perfKpis"></div>
+
+<!-- AI Overview -->
+<div class="narrative-card" id="perfOverviewNarrative" style="display:none">
+    <h2>Weekly Overview <span class="badge badge-status" style="margin-left:8px;font-size:10px">AI Generated</span></h2>
+    <div id="perfOverviewText"></div>
+</div>
+
+<!-- 30-Day Trends -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Bookings — 30 Day Trend</h2>
+        <div class="chart-container chart-md">
+            <canvas id="perfBookingsTrend"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Revenue — 30 Day Trend</h2>
+        <div class="chart-container chart-md">
+            <canvas id="perfRevenueTrend"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Error rate + Sold-out charts -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Error Rate — 30 Day Trend</h2>
+        <div class="chart-container chart-md">
+            <canvas id="perfErrorTrend"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Provider Mix — This Week</h2>
+        <div class="chart-container chart-md">
+            <canvas id="perfProviderMix"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Provider Summary Table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Provider Summary</h2>
+        <span class="table-meta" id="perfTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Provider</th>
+                    <th style="text-align:right">Bookings</th>
+                    <th style="text-align:right">WoW</th>
+                    <th style="text-align:right">Revenue</th>
+                    <th style="text-align:right">WoW</th>
+                    <th style="text-align:right">Error Rate</th>
+                    <th style="text-align:right">Sold-Out Rate</th>
+                    <th style="text-align:right">&euro;/Booking</th>
+                </tr>
+            </thead>
+            <tbody id="perfProviderBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Provider Detail -->
+<div class="chart-card" style="padding:0;overflow:hidden" id="perfProviderDetail">
+    <div style="padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px">
+        <h2 style="margin:0">Provider Detail</h2>
+        <select id="perfProviderSelect" style="padding:6px 12px;border-radius:8px;border:1px solid var(--border);background:var(--bg-secondary);color:var(--text-primary);font-size:13px;cursor:pointer"></select>
+    </div>
+    <div style="padding:24px">
+        <!-- Provider KPIs -->
+        <div class="stats-grid" id="perfProviderKpis" style="margin-bottom:20px"></div>
+        <!-- Provider chart -->
+        <div class="charts-row">
+            <div>
+                <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Daily Bookings &amp; Failures</h3>
+                <div class="chart-container chart-md">
+                    <canvas id="perfProviderChart"></canvas>
+                </div>
+            </div>
+            <div>
+                <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Error Rate Trend</h3>
+                <div class="chart-container chart-md">
+                    <canvas id="perfProviderErrorChart"></canvas>
+                </div>
+            </div>
+        </div>
+        <!-- Provider AI analysis -->
+        <div class="narrative-card" id="perfProviderNarrative" style="display:none;margin-top:20px;margin-bottom:0">
+            <h2>Provider Analysis <span class="badge badge-status" style="margin-left:8px;font-size:10px">AI Generated</span></h2>
+            <div id="perfProviderAnalysisText"></div>
+        </div>
+    </div>
+</div>

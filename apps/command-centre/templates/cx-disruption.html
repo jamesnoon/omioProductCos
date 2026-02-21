@@ -1,0 +1,112 @@
+<div class="page-header">
+    <div>
+        <h1>Network Disruption</h1>
+        <div class="subtitle" id="cxdSubtitle">Active incidents, weather alerts & engineering works across the UK network</div>
+    </div>
+    <a href="#/cx" class="badge badge-behind" style="font-size:11px;padding:4px 10px;text-decoration:none">&larr; Customer Journeys</a>
+</div>
+
+<!-- KPI cards -->
+<div class="stats-grid" id="cxdKpis"></div>
+
+<!-- Charts row 1 -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Incidents by Carrier</h2>
+        <div class="chart-container chart-md">
+            <canvas id="cxdCarrierBar"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Incidents by Corridor</h2>
+        <div class="chart-container chart-md">
+            <canvas id="cxdCorridorBar"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Charts row 2 -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Incidents by Type</h2>
+        <div class="chart-container chart-md">
+            <canvas id="cxdTypeDoughnut"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Incidents by Severity</h2>
+        <div class="chart-container chart-md">
+            <canvas id="cxdSeverityDoughnut"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Incidents table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Active Incidents</h2>
+        <span class="table-meta" id="cxdIncidentsMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="cxdIncidentsSortHead">
+                    <th class="sortable" data-sort="severity">Severity</th>
+                    <th class="sortable" data-sort="type">Type</th>
+                    <th class="sortable" data-sort="title">Title</th>
+                    <th>Affected Routes</th>
+                    <th>Affected Carriers</th>
+                    <th class="sortable" data-sort="startTime">Started</th>
+                    <th class="sortable" data-sort="expectedEnd">Expected End</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody id="cxdIncidentsBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Weather alerts table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Weather Alerts</h2>
+        <span class="table-meta" id="cxdWeatherMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Level</th>
+                    <th>Region</th>
+                    <th>Type</th>
+                    <th>Description</th>
+                    <th>Valid From</th>
+                    <th>Valid Until</th>
+                </tr>
+            </thead>
+            <tbody id="cxdWeatherBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Engineering works table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Engineering Works</h2>
+        <span class="table-meta" id="cxdEngMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Location</th>
+                    <th>Description</th>
+                    <th>Affected Carriers</th>
+                    <th>Dates</th>
+                    <th>Impact</th>
+                </tr>
+            </thead>
+            <tbody id="cxdEngBody"></tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,103 @@
+<div class="page-header" style="flex-direction:column;align-items:flex-start;gap:8px">
+    <div style="display:flex;align-items:center;gap:16px;width:100%;flex-wrap:wrap">
+        <a href="#/carriers" style="color:var(--accent);text-decoration:none;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:4px">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            All Carriers
+        </a>
+        <div style="flex:1">
+            <h1 id="carrDetailTitle" style="margin:0">Carrier Detail</h1>
+            <div class="subtitle" id="carrDetailSubtitle"></div>
+        </div>
+        <div id="carrPrevNext" style="display:flex;gap:8px;font-size:13px"></div>
+    </div>
+</div>
+
+<!-- Info Card -->
+<div id="carrInfoCard" style="margin-bottom:20px;padding:16px 20px;border-radius:10px;background:var(--bg-secondary);border:1px solid var(--border)"></div>
+
+<!-- Sales Section -->
+<div class="chart-card" style="padding:24px">
+    <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Sales Performance</h3>
+    <div class="stats-grid" id="carrDetailKpis" style="margin-bottom:16px"></div>
+    <div class="charts-row" id="carrDetailTrendRow">
+        <div style="flex:1">
+            <h4 style="font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:8px">Daily Trend (30 days)</h4>
+            <div class="chart-container chart-md">
+                <canvas id="carrDetailTrend"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Supply Section -->
+<div class="chart-card" style="padding:24px">
+    <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Supply & Network</h3>
+    <div class="stats-grid" id="carrSupplyKpis" style="margin-bottom:16px"></div>
+    <div class="charts-row">
+        <div style="flex:1">
+            <h4 style="font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:8px">Key Routes</h4>
+            <div id="carrKeyRoutesList" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+        </div>
+    </div>
+</div>
+
+<!-- HHI Competition Section -->
+<div class="chart-card" style="padding:24px">
+    <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Competition (HHI Index)</h3>
+    <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px">
+        <div id="carrHhiGauge"></div>
+        <div id="carrHhiSummary" style="font-size:13px;color:var(--text-secondary)"></div>
+    </div>
+    <div class="charts-row">
+        <div style="flex:1">
+            <h4 style="font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:8px">Route-Level HHI</h4>
+            <div class="chart-container chart-md">
+                <canvas id="carrHhiBar"></canvas>
+            </div>
+        </div>
+    </div>
+    <!-- Competitors table -->
+    <div class="table-card" style="margin-top:16px;margin-bottom:0;box-shadow:none;border:1px solid var(--border)">
+        <div class="table-header">
+            <h2>Route Competition Breakdown</h2>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Route</th>
+                        <th style="text-align:right">HHI</th>
+                        <th>Competitors</th>
+                        <th>Market Shares</th>
+                    </tr>
+                </thead>
+                <tbody id="carrCompetitorsTable"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Inventory Section -->
+<div class="chart-card" style="padding:24px">
+    <h3 style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:12px">Inventory & Product</h3>
+    <div class="charts-row">
+        <div>
+            <h4 style="font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:8px">Booking Mix</h4>
+            <div class="chart-container chart-md">
+                <canvas id="carrInventoryMix"></canvas>
+            </div>
+        </div>
+        <div style="flex:1">
+            <h4 style="font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:8px">Amenities</h4>
+            <div id="carrAmenities" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px"></div>
+            <h4 style="font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:8px">Fare Types</h4>
+            <div id="carrFareTypes" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Route Map Placeholder -->
+<div id="carrRouteMapPlaceholder" style="margin-top:24px;padding:32px;border-radius:10px;background:var(--bg-secondary);border:2px dashed var(--border);text-align:center">
+    <div style="font-size:14px;font-weight:600;color:var(--text-secondary)">Route Map</div>
+    <div style="font-size:12px;color:var(--text-muted);margin-top:4px">Coming soon — geographic route visualisation</div>
+</div>

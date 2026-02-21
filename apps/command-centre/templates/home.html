@@ -1,0 +1,53 @@
+<div class="page-header">
+    <div>
+        <h1>Home</h1>
+        <div class="subtitle" id="homeSubtitle">Daily overview &middot; UK Coverage Squad</div>
+    </div>
+    <span class="sample-banner" id="homeSampleBanner" style="display:none">Sample Data</span>
+</div>
+
+<!-- KPI cards -->
+<div class="stats-grid" id="homeKpis"></div>
+
+<!-- Booking Heatmap -->
+<div class="chart-card">
+    <div id="homeHeatmap"></div>
+</div>
+
+<!-- Charts row -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Traffic by Channel</h2>
+        <div class="chart-container chart-md">
+            <canvas id="trafficChannelChart"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Revenue by Carrier</h2>
+        <div class="chart-container chart-md">
+            <canvas id="revenueCarrierChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Attention Flags -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Attention Flags</h2>
+        <span class="table-meta" id="flagsMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Severity</th>
+                    <th>Category</th>
+                    <th>Title</th>
+                    <th>Detail</th>
+                    <th>Link</th>
+                </tr>
+            </thead>
+            <tbody id="flagsTableBody"></tbody>
+        </table>
+    </div>
+</div>

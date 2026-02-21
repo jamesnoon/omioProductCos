@@ -1,0 +1,68 @@
+<div class="page-header">
+    <div>
+        <h1>Backlog</h1>
+        <div class="subtitle" id="backlogSubtitle">UKI project backlog &middot; Epics &amp; unscheduled items</div>
+    </div>
+</div>
+
+<!-- Stats -->
+<div class="stats-grid" id="backlogStats"></div>
+
+<!-- Charts row: priority + age -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>By Priority</h2>
+        <div class="chart-container chart-md">
+            <canvas id="backlogPriorityChart"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Age Distribution</h2>
+        <div class="chart-container chart-md">
+            <canvas id="backlogAgeChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Label summary -->
+<div class="table-card" id="labelSummaryCard">
+    <div class="table-header">
+        <h2>Labels</h2>
+        <span class="table-meta" id="labelSummaryMeta"></span>
+    </div>
+    <div style="padding:16px 24px" id="labelSummaryContainer"></div>
+</div>
+
+<!-- Label filter bar -->
+<div class="filter-bar" id="labelFilterBar" style="display:none">
+    <div class="filter-bar-inner">
+        <span class="filter-bar-label">Filtering by:</span>
+        <div id="activeFilters"></div>
+        <button class="filter-clear-btn" id="clearFiltersBtn">Clear all</button>
+    </div>
+</div>
+
+<!-- All items table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>All Backlog Items</h2>
+        <span class="table-meta" id="backlogTableMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="backlogSortHead">
+                    <th class="sortable" data-sort="key">Issue</th>
+                    <th class="sortable" data-sort="summary">Summary</th>
+                    <th class="sortable" data-sort="type">Type</th>
+                    <th class="sortable" data-sort="status">Status</th>
+                    <th class="sortable" data-sort="priority">Priority</th>
+                    <th class="sortable" data-sort="assignee">Assignee</th>
+                    <th>Labels</th>
+                    <th class="sortable" data-sort="age">Age</th>
+                </tr>
+            </thead>
+            <tbody id="backlogTableBody"></tbody>
+        </table>
+    </div>
+</div>

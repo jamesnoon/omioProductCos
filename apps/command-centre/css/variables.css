@@ -1,0 +1,66 @@
+/* ProductCOS Design Tokens — extracted from sprint-burndown.html */
+:root {
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F8F9FA;
+    --bg-card: #FFFFFF;
+    --text-primary: #1A1A2E;
+    --text-secondary: #6B7280;
+    --text-muted: #9CA3AF;
+    --border: #E5E7EB;
+    --border-light: #F3F4F6;
+    --accent: #FF6B35;
+    --accent-light: rgba(255, 107, 53, 0.1);
+    --ideal: #1A1A2E;
+    --scope: #E8E8E8;
+    --scope-border: #D1D5DB;
+    --done-bg: #ECFDF5;
+    --done-text: #065F46;
+    --carried-bg: #FFF7ED;
+    --carried-text: #9A3412;
+    --removed-bg: #FEF2F2;
+    --removed-text: #991B1B;
+    --blocked-bg: #FEF2F2;
+    --blocked-text: #991B1B;
+    --inprogress-bg: #EFF6FF;
+    --inprogress-text: #1E40AF;
+    --todo-bg: #F3F4F6;
+    --todo-text: #4B5563;
+    --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+    --shadow-lg: 0 4px 12px rgba(0,0,0,0.1);
+    --nav-width: 240px;
+    --nav-bg: #1A1A2E;
+    --nav-text: #9CA3AF;
+    --nav-text-active: #FFFFFF;
+    --nav-accent: #FF6B35;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #0F0F1A;
+    --bg-secondary: #1A1A2E;
+    --bg-card: #1E1E32;
+    --text-primary: #F3F4F6;
+    --text-secondary: #9CA3AF;
+    --text-muted: #6B7280;
+    --border: #2D2D44;
+    --border-light: #252540;
+    --accent: #FF6B35;
+    --accent-light: rgba(255, 107, 53, 0.15);
+    --ideal: #A5B4FC;
+    --scope: #2D2D44;
+    --scope-border: #3D3D55;
+    --done-bg: rgba(6, 95, 70, 0.2);
+    --done-text: #6EE7B7;
+    --carried-bg: rgba(154, 52, 18, 0.2);
+    --carried-text: #FDBA74;
+    --removed-bg: rgba(153, 27, 27, 0.2);
+    --removed-text: #FCA5A5;
+    --blocked-bg: rgba(153, 27, 27, 0.2);
+    --blocked-text: #FCA5A5;
+    --inprogress-bg: rgba(30, 64, 175, 0.2);
+    --inprogress-text: #93C5FD;
+    --todo-bg: rgba(75, 85, 99, 0.2);
+    --todo-text: #D1D5DB;
+    --shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --shadow-lg: 0 4px 12px rgba(0,0,0,0.4);
+    --nav-bg: #0F0F1A;
+}

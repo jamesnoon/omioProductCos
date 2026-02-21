@@ -1,0 +1,113 @@
+<div class="page-header">
+    <div>
+        <h1>Commercial Economics</h1>
+        <div class="subtitle" id="commSubtitle">API provider commission structure &amp; optimisation</div>
+    </div>
+    <div class="badge badge-behind" style="font-size:11px;padding:4px 10px">Sample Data</div>
+</div>
+
+<!-- KPI cards -->
+<div class="stats-grid" id="commKpis"></div>
+
+<!-- Charts Row 1 -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Commission by Provider</h2>
+        <div class="chart-container chart-md">
+            <canvas id="commProviderCommBar"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Effective Rate by Provider</h2>
+        <div class="chart-container chart-md">
+            <canvas id="commProviderRateBar"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Charts Row 2 -->
+<div class="charts-row">
+    <div class="chart-card">
+        <h2>Commission by Corridor</h2>
+        <div class="chart-container chart-md">
+            <canvas id="commCorridorDoughnut"></canvas>
+        </div>
+    </div>
+    <div class="chart-card">
+        <h2>Volume vs Tier Structure</h2>
+        <div class="chart-container chart-md">
+            <canvas id="commVolumeTierBar"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Provider Commission Tiers table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Provider Commission Tiers</h2>
+        <span class="table-meta" id="commTiersMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="commTierSortHead">
+                    <th class="sortable" data-sort="provider">Provider</th>
+                    <th class="sortable" data-sort="tier">Tier</th>
+                    <th class="sortable" data-sort="minVolume" style="text-align:right">Min Volume</th>
+                    <th class="sortable" data-sort="maxVolume" style="text-align:right">Max Volume</th>
+                    <th class="sortable" data-sort="rate" style="text-align:right">Rate %</th>
+                    <th>Valid Period</th>
+                    <th class="sortable" data-sort="currentVol" style="text-align:right">Current Vol/wk</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="commTierBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Corridor filter -->
+<div class="table-card" id="commCorridorCard">
+    <div class="table-header">
+        <h2>Corridors</h2>
+        <span class="table-meta" id="commCorridorMeta"></span>
+    </div>
+    <div style="padding:16px 24px" id="commCorridorContainer"></div>
+</div>
+
+<!-- Corridor filter bar -->
+<div class="filter-bar" id="commFilterBar" style="display:none">
+    <div class="filter-bar-inner">
+        <span class="filter-bar-label">Filtering by:</span>
+        <div id="commActiveFilters"></div>
+        <button class="filter-clear-btn" id="commClearFiltersBtn">Clear all</button>
+    </div>
+</div>
+
+<!-- Route Economics table -->
+<div class="table-card">
+    <div class="table-header">
+        <h2>Route Economics</h2>
+        <span class="table-meta" id="commRouteMeta"></span>
+    </div>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="commRouteSortHead">
+                    <th class="sortable" data-sort="routeName">Route</th>
+                    <th class="sortable" data-sort="corridor">Corridor</th>
+                    <th class="sortable" data-sort="carrier">Carrier</th>
+                    <th class="sortable" data-sort="bookings" style="text-align:right">Bookings/wk</th>
+                    <th class="sortable" data-sort="grossRevenue" style="text-align:right">Gross Rev</th>
+                    <th>Provider Split</th>
+                    <th class="sortable" data-sort="effectiveRate" style="text-align:right">Eff. Rate</th>
+                    <th class="sortable" data-sort="commission" style="text-align:right">Commission</th>
+                    <th class="sortable" data-sort="bestAlt">Best Alt</th>
+                    <th class="sortable" data-sort="altRate" style="text-align:right">Alt Rate</th>
+                    <th class="sortable" data-sort="opportunity" style="text-align:right">Opportunity</th>
+                </tr>
+            </thead>
+            <tbody id="commRouteBody"></tbody>
+        </table>
+    </div>
+</div>
